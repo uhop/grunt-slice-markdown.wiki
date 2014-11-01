@@ -53,7 +53,7 @@ Default: `{}`.
 
 ## `markedOptions`
 
-Object, which governs behavior of a Markdown processor. Internally the plugin uses [marked](https://github.com/chjj/marked). See [marked](https://github.com/chjj/marked) documentatin for more details.
+Object, which governs behavior of a Markdown processor. Internally the plugin uses [marked](https://github.com/chjj/marked). See [marked](https://github.com/chjj/marked) documentation for more details.
 
 Property `renderer` is always redefined as `new marked.Renderer()`, so no need to specify it.
 
