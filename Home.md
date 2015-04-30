@@ -1,4 +1,6 @@
-# Plugin options
+# Plugin 0.2.x options
+
+*For old 0.1.x options see [old docs](./Docs_0.1.x).*
 
 ## `splitter`
 
@@ -51,13 +53,13 @@ Object, which is passed to a template as `params`. Can be anything.
 
 Default: `{}`.
 
-## `markedOptions`
+## `markdownItOptions`
 
-Object, which governs behavior of a Markdown processor. Internally the plugin uses [marked](https://github.com/chjj/marked). See [marked](https://github.com/chjj/marked) documentation for more details.
+Object, which governs behavior of a Markdown processor. Internally the plugin uses [markdown-it](https://github.com/markdown-it/markdown-it). See its documentation for more details.
 
-Property `renderer` is always redefined as `new marked.Renderer()`, so no need to specify it.
+For convenience, a number of useful plugins is included, as well as a custom tag to wrap an arbitrary text in a container with user-specified CSS classes. Read all about it in [how markdown-it is used](Markdown-it_details).
 
-Default: `{}`.
+Default: `{html: true, typographer: true}`.
 
 # Template parameters
 
