@@ -55,7 +55,8 @@ This is <em>red</em> paragraph.
 </div>
 
 <div class="right big">
-This paragraph is <strong>right-aligned</strong> and uses <strong>big</strong> font.
+This paragraph is <strong>right-aligned</strong> and
+uses <strong>big</strong> font.
 </div>
 ```
 
