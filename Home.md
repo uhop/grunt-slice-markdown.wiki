@@ -57,7 +57,7 @@ Default: `{}`.
 
 Object, which governs behavior of a Markdown processor. Internally the plugin uses [markdown-it](https://github.com/markdown-it/markdown-it). See its documentation for more details.
 
-For convenience, a number of useful plugins is included, as well as a custom tag to wrap an arbitrary text in a container with user-specified CSS classes. Read all about it in [how markdown-it is used](markdown-it\ details).
+For convenience, a number of useful plugins is included, as well as a custom tag to wrap an arbitrary text in a container with user-specified CSS classes. Read all about it in [how markdown-it is used](./markdown-it-details).
 
 Default: `{html: true, typographer: true}`.
 
