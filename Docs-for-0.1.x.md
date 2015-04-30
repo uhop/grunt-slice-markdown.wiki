@@ -1,4 +1,4 @@
-# Plugin options
+# Plugin 0.1.x options
 
 ## `splitter`
 
