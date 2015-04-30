@@ -1,6 +1,6 @@
 # Plugin 0.2.x options
 
-*For old 0.1.x options see [old docs](./Docs\ for\ 0.1.x).*
+*For old 0.1.x options see [old docs](./Docs-for-0.1.x).*
 
 ## `splitter`
 
