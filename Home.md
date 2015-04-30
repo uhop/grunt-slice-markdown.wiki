@@ -1,6 +1,6 @@
 # Plugin 0.2.x options
 
-*For old 0.1.x options see [old docs](./Docs_0.1.x).*
+*For old 0.1.x options see [old docs](./Docs\ for\ 0.1.x).*
 
 ## `splitter`
 
@@ -57,7 +57,7 @@ Default: `{}`.
 
 Object, which governs behavior of a Markdown processor. Internally the plugin uses [markdown-it](https://github.com/markdown-it/markdown-it). See its documentation for more details.
 
-For convenience, a number of useful plugins is included, as well as a custom tag to wrap an arbitrary text in a container with user-specified CSS classes. Read all about it in [how markdown-it is used](Markdown-it_details).
+For convenience, a number of useful plugins is included, as well as a custom tag to wrap an arbitrary text in a container with user-specified CSS classes. Read all about it in [how markdown-it is used](markdown-it\ details).
 
 Default: `{html: true, typographer: true}`.
 
